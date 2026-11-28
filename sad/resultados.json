@@ -1,0 +1,26 @@
+{
+    "dupla": {
+        "nome": "dupla 6",
+        "alunos": [
+          {"nome": "Lorena Quintino do Ó", "matricula": "24200407"},
+          {"nome": "Zainab Hanady Ibrahim Olivella", "matricula": "24105031"}
+        ]
+    },
+    "quartus": {
+        "os": "Ubuntu (imagem Quartus II)",
+        "versao": "13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition",
+        "fpga": {
+            "familia": "Cyclone II",
+            "dispositivo": "EP2C5AF256A7"
+        }
+    },
+    "utilizacao": {
+        "total combinational functions": 51,
+        "dedicated logic registers": 57,
+        "total pins": 41
+    },
+    "atraso": {
+        "Fmax": 164.02,
+        "unidade": "MHz"
+    }
+}

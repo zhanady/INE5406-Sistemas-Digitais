@@ -1,0 +1,12 @@
+# Arquivos gerados pelo Quartus/ModelSim/GHDL
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.wlf
+*.bak
+*.rpt
+*.summary
+*.cf
+transcript
